@@ -1,0 +1,2378 @@
+{
+  "app": "Auto Skout",
+  "profile_id": "kate-vehicles",
+  "profile_name": "Auto Skout \u2014 Kate",
+  "vertical": "vehicles",
+  "trailer_hunt": false,
+  "compare_export_enabled": true,
+  "make_preference": {
+    "make": "chevy",
+    "label": "Chevy / GMC \u00b7 HD tow \u00b7 cool vintage OK if 3/4-ton+",
+    "keywords": [
+      "chevy",
+      "chevrolet",
+      "silverado",
+      "gmc",
+      "sierra",
+      "2500hd",
+      "3500hd",
+      "square body",
+      "squarebody",
+      "c20",
+      "c30",
+      "k20",
+      "k30",
+      "cheyenne",
+      "vintage truck",
+      "classic truck",
+      "rust free",
+      "restored"
+    ]
+  },
+  "shop_home": {
+    "city": "Gardner",
+    "state": "CO",
+    "zip": "81040",
+    "lat": 37.7889,
+    "lng": -105.1644,
+    "default_route_dest": "Pueblo"
+  },
+  "shop_rules": {
+    "used_only": true,
+    "min_price_usd": 5000,
+    "max_price_usd": 20000,
+    "exclude_new_and_cpo": true,
+    "prioritize": "mechanical_quality_over_cosmetics",
+    "high_mileage_ok": true,
+    "rebuilt_mechanical_ok": true,
+    "has_hitch": true,
+    "make_preference": "chevy",
+    "trucks_only": true,
+    "exclude_ram": true,
+    "exclude_dually": true,
+    "exclude_parts": true,
+    "avoid_ford_6_0_powerstroke": true,
+    "prefer_crew_cab": true,
+    "prefer_lt_or_better": true,
+    "prefer_srw": true,
+    "daily_driver": true,
+    "avion_tow_max_per_month": 1,
+    "older_trucks_ok": true,
+    "square_body_ok": true,
+    "vintage_box_cars_ok": true,
+    "cool_special_ok": true,
+    "prefer_vintage_cool_condition": true,
+    "hunt_vintage_hd_first": true,
+    "vintage_must_hd_tow": true,
+    "require_hd_tow": true,
+    "min_fit_score_show": 55,
+    "drop_junkers": true,
+    "vintage_years_priority": [
+      1955,
+      1991
+    ],
+    "hunt_better_than_co": true,
+    "search_center": "san_jose",
+    "truck_buy_hold_until": null,
+    "buy_now": true,
+    "ca_to_co_corridor": true,
+    "corridor_routes": [
+      "i80_i70",
+      "i40_i25_alt"
+    ],
+    "co_buy_bar_usd": 9500,
+    "co_bar_is_reference_only": true,
+    "prefer_near_and_on_route": true,
+    "drive_home_ok_for_good_fit": true,
+    "extra_drive_requires": "good_fit_or_special",
+    "extra_drive_min_save_vs_co_usd": 2000,
+    "extra_drive_special_ok": true
+  },
+  "web_marketplaces": {
+    "shop": {
+      "zip": "95112",
+      "city": "San Jose",
+      "state": "CA",
+      "radius_miles": 150,
+      "max_price_usd": 20000,
+      "min_year": 1973,
+      "notes": "San Jose start \u00b7 expand for better-than-CO deals \u00b7 CA\u2192CO corridor stops OK \u00b7 far detour only for deep deal or cool vintage HD \u00b7 square-body 3/4-ton+ OK \u00b7 must tow Avion 36\u2032 \u00b7 no half-ton priority \u00b7 quality over cosmetics \u00b7 \u2264$20k\n"
+    },
+    "sites": [
+      {
+        "id": "autotempest",
+        "name": "AutoTempest",
+        "tier": "A",
+        "browse_login": "browse_none",
+        "alerts_login": "optional",
+        "tags": [
+          "aggregator",
+          "cars",
+          "trucks"
+        ],
+        "home": "https://www.autotempest.com/",
+        "notes": "One search across CL, CarGurus, Autotrader, etc. Start here daily."
+      },
+      {
+        "id": "autotrader",
+        "name": "Autotrader",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "dealer",
+          "private",
+          "trucks"
+        ],
+        "home": "https://www.autotrader.com/",
+        "notes": "My Autotrader \u2014 saved searches & email alerts (free account). Strong truck filters."
+      },
+      {
+        "id": "cargurus",
+        "name": "CarGurus",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "dealer",
+          "private",
+          "trucks",
+          "deal_rating"
+        ],
+        "home": "https://www.cargurus.com/",
+        "notes": "Deal rating vs market. Save search + subscribe for new listings under $20k."
+      },
+      {
+        "id": "cars_com",
+        "name": "Cars.com",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "dealer",
+          "private",
+          "trucks"
+        ],
+        "home": "https://www.cars.com/",
+        "notes": "Similar inventory to Autotrader; cross-check price on same VIN."
+      },
+      {
+        "id": "autolist",
+        "name": "Autolist",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "aggregator",
+          "app"
+        ],
+        "home": "https://www.autolist.com/",
+        "notes": "Pulls many dealer feeds; price-drop alerts on saved listings."
+      },
+      {
+        "id": "truecar",
+        "name": "TrueCar",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "dealer",
+          "pricing"
+        ],
+        "home": "https://www.truecar.com/",
+        "notes": "Market pricing context; good for verifying if ask is high/low."
+      },
+      {
+        "id": "edmunds",
+        "name": "Edmunds",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "dealer",
+          "inventory_alerts"
+        ],
+        "home": "https://www.edmunds.com/inventory/used/srp.html",
+        "notes": "Edmunds Insider \u2014 inventory email alerts by ZIP/filter (free)."
+      },
+      {
+        "id": "iseecars",
+        "name": "iSeeCars",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "optional",
+        "tags": [
+          "aggregator",
+          "price_drop"
+        ],
+        "home": "https://www.iseecars.com/",
+        "notes": "Email alerts for new matches + price drops; can save without account on some flows."
+      },
+      {
+        "id": "carfax",
+        "name": "Carfax Used Car Listings",
+        "tier": "A",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "dealer",
+          "history"
+        ],
+        "home": "https://www.carfax.com/Used-Cars",
+        "notes": "One-owner / service-history filters; login to save."
+      },
+      {
+        "id": "craigslist",
+        "name": "Craigslist",
+        "tier": "B",
+        "browse_login": "browse_none",
+        "alerts_login": "n/a",
+        "tags": [
+          "private",
+          "local"
+        ],
+        "home": "https://denver.craigslist.org/search/cto?max_price=20000&min_price=5000&query=f-250",
+        "notes": "Also cosprings, pueblo. Best private/fleet ugly trucks."
+      },
+      {
+        "id": "facebook_marketplace",
+        "name": "Facebook Marketplace",
+        "tier": "B",
+        "browse_login": "act_login",
+        "alerts_login": "act_login",
+        "tags": [
+          "private",
+          "local"
+        ],
+        "home": "https://www.facebook.com/marketplace/",
+        "notes": "Filter Owner \u00b7 price max $20k \u00b7 200 mi from Gardner."
+      },
+      {
+        "id": "offerup",
+        "name": "OfferUp",
+        "tier": "B",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "private",
+          "local"
+        ],
+        "home": "https://offerup.com/",
+        "notes": "Also in Skout kate-vehicles."
+      },
+      {
+        "id": "privateauto",
+        "name": "PrivateAuto",
+        "tier": "B",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "private",
+          "verified"
+        ],
+        "home": "https://privateauto.com/",
+        "notes": "ID-verified private sales; browse open, buy/sell needs account."
+      },
+      {
+        "id": "ebay_motors",
+        "name": "eBay Motors",
+        "tier": "B",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "national",
+          "trucks",
+          "vintage"
+        ],
+        "home": "https://www.ebay.com/motors",
+        "notes": "Saved search alerts; Duramax HD + square-body / C10 vintage."
+      },
+      {
+        "id": "carsandbids",
+        "name": "Cars & Bids",
+        "tier": "B",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "auction",
+          "vintage",
+          "cool_special"
+        ],
+        "home": "https://carsandbids.com/",
+        "notes": "Enthusiast auctions \u2014 C10 / square-body / cool specials."
+      },
+      {
+        "id": "classiccars",
+        "name": "ClassicCars.com",
+        "tier": "B",
+        "browse_login": "browse_optional",
+        "alerts_login": "optional",
+        "tags": [
+          "vintage",
+          "square_body"
+        ],
+        "home": "https://classiccars.com/",
+        "notes": "Vintage boxy trucks \u00b7 C10/C20/K20."
+      },
+      {
+        "id": "hemmings",
+        "name": "Hemmings",
+        "tier": "B",
+        "browse_login": "browse_optional",
+        "alerts_login": "optional",
+        "tags": [
+          "vintage",
+          "classic"
+        ],
+        "home": "https://www.hemmings.com/classifieds/",
+        "notes": "Classic / square-body classifieds."
+      },
+      {
+        "id": "cumminsforum",
+        "name": "CumminsForum Classifieds",
+        "tier": "C",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "forum",
+          "diesel",
+          "ram"
+        ],
+        "home": "https://www.cumminsforum.com/classifieds/",
+        "notes": "Ram 2500/3500 diesel; rebuilt trans common in ads."
+      },
+      {
+        "id": "powerstroke",
+        "name": "PowerStroke.org Classifieds",
+        "tier": "C",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "forum",
+          "diesel",
+          "ford"
+        ],
+        "home": "https://www.powerstroke.org/classifieds/",
+        "notes": "7.3 / 6.7 owner-maintained trucks."
+      },
+      {
+        "id": "dieselplace",
+        "name": "Diesel Place \u2014 GM Trucks",
+        "tier": "C",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "forum",
+          "diesel",
+          "duramax"
+        ],
+        "home": "https://www.dieselplace.com/forums/classifieds.28/",
+        "notes": "Duramax 2500HD/3500HD."
+      },
+      {
+        "id": "silveradosierra",
+        "name": "SilveradoSierra.com Classifieds",
+        "tier": "C",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "forum",
+          "gas",
+          "gm"
+        ],
+        "home": "https://www.silveradosierra.com/classifieds/",
+        "notes": "GM gas work trucks and rebuilds."
+      },
+      {
+        "id": "govdeals",
+        "name": "GovDeals / AllSurplus",
+        "tier": "E",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "auction",
+          "surplus",
+          "municipal",
+          "grant_angle"
+        ],
+        "home": "https://www.govdeals.com/",
+        "notes": "Fleet/municipal surplus trucks \u2014 CO+FL state filters. Also scraped into Auto Skout feed."
+      },
+      {
+        "id": "publicsurplus",
+        "name": "Public Surplus",
+        "tier": "E",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "auction",
+          "surplus",
+          "government"
+        ],
+        "home": "https://www.publicsurplus.com/",
+        "notes": "State/county surplus vehicles. Scraped into feed when Playwright available."
+      },
+      {
+        "id": "propertyroom",
+        "name": "PropertyRoom",
+        "tier": "E",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "auction",
+          "police",
+          "seized",
+          "repo"
+        ],
+        "home": "https://www.propertyroom.com/",
+        "notes": "Police/seized property auctions \u2014 trucks under $20k."
+      },
+      {
+        "id": "gsa_auctions",
+        "name": "GSA Fleet Vehicle Sales",
+        "tier": "E",
+        "browse_login": "browse_none",
+        "alerts_login": "optional",
+        "tags": [
+          "auction",
+          "federal",
+          "fleet"
+        ],
+        "home": "https://autoauctions.gsa.gov/",
+        "notes": "Retired federal fleet \u2014 often work trucks; verify tow rating + hitch."
+      },
+      {
+        "id": "govplanet",
+        "name": "GovPlanet",
+        "tier": "E",
+        "browse_login": "browse_optional",
+        "alerts_login": "act_login",
+        "tags": [
+          "auction",
+          "commercial",
+          "military"
+        ],
+        "home": "https://www.govplanet.com/",
+        "notes": "Commercial/medium-duty \u2014 box trucks, flatbeds; shipping cost matters."
+      },
+      {
+        "id": "rvtrader",
+        "name": "RV Trader",
+        "tier": "D",
+        "browse_login": "browse_optional",
+        "alerts_login": "required",
+        "tags": [
+          "rv",
+          "avion_comps"
+        ],
+        "home": "https://www.rvtrader.com/",
+        "notes": "Avion comp searches \u2014 separate from tow rig."
+      },
+      {
+        "id": "airstream_classifieds",
+        "name": "Airstream Classifieds",
+        "tier": "D",
+        "browse_login": "browse_optional",
+        "alerts_login": "optional",
+        "tags": [
+          "avion_comps"
+        ],
+        "home": "https://www.airstreamclassifieds.com/",
+        "notes": "Avion listings mixed with Airstream."
+      }
+    ],
+    "searches": [
+      {
+        "label": "AutoTempest \u2014 Chevy \u2264$9.5k near SJ (500 mi)",
+        "site": "autotempest",
+        "url": "https://www.autotempest.com/results?make=chevrolet&zip=95112&radius=500&maxprice=9500&minprice=3000&minyear=1973&maxyear=2015"
+      },
+      {
+        "label": "AutoTempest \u2014 HD / Duramax / C20\u2013K30 \u2264$20k SJ",
+        "site": "autotempest",
+        "url": "https://www.autotempest.com/results?zip=95112&radius=500&maxprice=20000&minprice=3000&minyear=1973&maxyear=2015&keywords=2500+OR+3500+OR+duramax+OR+square+body+OR+c20+OR+c30+OR+k20+OR+k30"
+      },
+      {
+        "label": "Autotrader \u2014 Silverado 2500 \u2264$20k (SJ 200 mi)",
+        "site": "autotrader",
+        "url": "https://www.autotrader.com/cars-for-sale/truck/cars-between-5000-and-20000/chevrolet/san-jose-ca?endYear=2015&searchRadius=200&sortBy=derivedpriceASC&startYear=2001"
+      },
+      {
+        "label": "CarGurus \u2014 Silverado 2500 \u2264$20k SJ",
+        "site": "cargurus",
+        "url": "https://www.cargurus.com/Cars/l-Used-Chevrolet-Silverado-2500HD-d313_L12614#resultsPage=1"
+      },
+      {
+        "label": "Cars.com \u2014 Silverado 2500HD \u2264$20k SJ 200 mi",
+        "site": "cars_com",
+        "url": "https://www.cars.com/shopping/results/?stock_type=used&makes[]=chevrolet&models[]=chevrolet-silverado_2500hd&maximum_distance=200&zip=95112&list_price_max=20000&list_price_min=4000&year_max=2015&year_min=2001&sort=list_price_asc"
+      },
+      {
+        "label": "eBay Motors \u2014 Duramax 2500 near 95112",
+        "site": "ebay_motors",
+        "url": "https://www.ebay.com/sch/i.html?_nkw=silverado+2500+duramax&_sacat=6001&LH_ItemCondition=3000&_udhi=20000&_udlo=3000&_stpos=95112&_sadis=500"
+      },
+      {
+        "label": "eBay Motors \u2014 square body / C20 / K20 / K30",
+        "site": "ebay_motors",
+        "url": "https://www.ebay.com/sch/i.html?_nkw=chevy+c20+OR+chevy+c30+OR+%22square+body%22+OR+k20+OR+k30&_sacat=6001&_udhi=20000&_udlo=2000&_stpos=95112&_sadis=800"
+      },
+      {
+        "label": "Cars & Bids \u2014 Chevrolet HD truck auctions",
+        "site": "carsandbids",
+        "url": "https://carsandbids.com/search?q=chevrolet+c20+OR+silverado+2500+OR+k30"
+      },
+      {
+        "label": "ClassicCars.com \u2014 Chevy trucks 1967\u20131991 \u2264$20k",
+        "site": "classiccars",
+        "url": "https://classiccars.com/listings/find/1967-1991/chevrolet?keywords=truck&price_max=20000"
+      },
+      {
+        "label": "Hemmings \u2014 square body chevy",
+        "site": "hemmings",
+        "url": "https://www.hemmings.com/classifieds/cars-for-sale?q=square+body+chevy&price_max=20000"
+      },
+      {
+        "label": "Diesel Place \u2014 GM Duramax classifieds",
+        "site": "dieselplace",
+        "url": "https://www.dieselplace.com/forums/classifieds/categories/trucks.28/"
+      },
+      {
+        "label": "SilveradoSierra \u2014 trucks for sale",
+        "site": "silveradosierra",
+        "url": "https://www.silveradosierra.com/classifieds/categories/trucks-for-sale.2/"
+      },
+      {
+        "label": "CL SF Bay \u2014 2500 / Duramax owner",
+        "site": "craigslist",
+        "url": "https://sfbay.craigslist.org/search/cta?query=2500|duramax|3500hd&max_price=20000&min_price=5000&purveyor=owner"
+      },
+      {
+        "label": "CL Sacramento \u2014 Duramax 2500",
+        "site": "craigslist",
+        "url": "https://sacramento.craigslist.org/search/cta?query=duramax+2500&max_price=20000&min_price=5000"
+      },
+      {
+        "label": "CL Reno \u2014 Duramax / 2500 (I-80)",
+        "site": "craigslist",
+        "url": "https://reno.craigslist.org/search/cta?query=duramax|2500hd&max_price=20000&min_price=5000"
+      },
+      {
+        "label": "CL Salt Lake \u2014 Duramax 2500 (I-80)",
+        "site": "craigslist",
+        "url": "https://saltlakecity.craigslist.org/search/cta?query=duramax+2500&max_price=20000&min_price=5000"
+      },
+      {
+        "label": "CL West Slope \u2014 Duramax (I-70)",
+        "site": "craigslist",
+        "url": "https://westslope.craigslist.org/search/cta?query=duramax|2500hd&max_price=20000&min_price=5000"
+      },
+      {
+        "label": "Facebook Marketplace \u2014 Duramax 2500 SJ",
+        "site": "facebook_marketplace",
+        "url": "https://www.facebook.com/marketplace/sanfrancisco/search/?query=duramax%202500&maxPrice=20000&minPrice=5000&topLevelVehicleType=truck"
+      },
+      {
+        "label": "Facebook Marketplace \u2014 square body C20 SJ",
+        "site": "facebook_marketplace",
+        "url": "https://www.facebook.com/marketplace/sanfrancisco/search/?query=square%20body%20c20&maxPrice=20000&minPrice=5000&topLevelVehicleType=truck"
+      },
+      {
+        "label": "OfferUp \u2014 Duramax 2500 near SJ",
+        "site": "offerup",
+        "url": "https://offerup.com/search/?q=duramax%202500&PRICE_MAX=20000&PRICE_MIN=5000"
+      },
+      {
+        "label": "GovDeals \u2014 silverado CA",
+        "site": "govdeals",
+        "url": "https://www.govdeals.com/en/search?kWord=silverado&state=CA"
+      },
+      {
+        "label": "GovDeals \u2014 work truck CO",
+        "site": "govdeals",
+        "url": "https://www.govdeals.com/en/search?kWord=work+truck&state=CO"
+      },
+      {
+        "label": "GSA Fleet \u2014 trucks",
+        "site": "gsa_auctions",
+        "url": "https://autoauctions.gsa.gov/auctions/home"
+      },
+      {
+        "label": "PrivateAuto \u2014 trucks",
+        "site": "privateauto",
+        "url": "https://privateauto.com/buy?query=silverado%202500"
+      },
+      {
+        "label": "AutoTempest \u2014 box/commercial \u2264$20k SJ",
+        "site": "autotempest",
+        "url": "https://www.autotempest.com/results?zip=95112&radius=500&maxprice=20000&minprice=1000&keywords=box+truck"
+      }
+    ]
+  },
+  "branding": {
+    "logo_icon": "ggl-goose-mark.svg",
+    "logo_favicon": "ggl-goose-mark.svg",
+    "wordmark": "Auto Skout",
+    "wordmark_parts": [
+      {
+        "text": "Auto",
+        "class": "logo-gilded"
+      },
+      {
+        "text": "Skout",
+        "class": "logo-accent"
+      }
+    ],
+    "footer_org": "Gilded Goose Limited"
+  },
+  "updated": "Wed Dec 23, 4:09 PM",
+  "location": "Gardner, CO 81040",
+  "active_trip": "Gardner home",
+  "pickup_contact": {
+    "name": "Kate",
+    "phone": "720-701-2646",
+    "email": "support@gildedgooselimited.com"
+  },
+  "pickup_template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+  "stats": {
+    "new": 7,
+    "checked": 57,
+    "showing": 7,
+    "duplicates_removed": 20
+  },
+  "score_tiers": {
+    "worth_the_drive_min": 75,
+    "must_email_min": 0
+  },
+  "image_stats": {
+    "with_photo": 7,
+    "without_photo": 0,
+    "total": 7
+  },
+  "show_all": true,
+  "rerun_command": ".venv/bin/python src/main.py --all --open",
+  "mark_seen_command": ".venv/bin/python src/main.py --mark-seen",
+  "recommended_platforms": [
+    {
+      "id": "buy_nothing",
+      "name": "Buy Nothing",
+      "icon": "\ud83c\udf81",
+      "status": "manual",
+      "why": "Gift economy groups \u2014 often on Facebook"
+    },
+    {
+      "id": "facebook_groups",
+      "name": "FB Groups",
+      "icon": "\ud83d\udc65",
+      "status": "setup",
+      "why": "Free & farm groups \u2014 run --discover-groups"
+    },
+    {
+      "id": "freecycle",
+      "name": "Freecycle",
+      "icon": "\u267b\ufe0f",
+      "status": "setup",
+      "why": "Town giveaway boards \u2014 join groups first"
+    }
+  ],
+  "asset_paths": {
+    "icons": "/Users/gildedgoose/free-stuff-alerts/assets",
+    "site_assets": "/Users/gildedgoose/free-stuff-alerts/site/assets",
+    "project": "/Users/gildedgoose/free-stuff-alerts"
+  },
+  "filter_groups": [
+    {
+      "id": "price",
+      "label": "Price",
+      "hint": "Check one or more bands (none checked = all prices)",
+      "options": [
+        {
+          "id": "price:5_10k",
+          "label": "$5k\u2013$10k"
+        },
+        {
+          "id": "price:10_15k",
+          "label": "$10k\u2013$15k"
+        },
+        {
+          "id": "price:15_20k",
+          "label": "$15k\u2013$20k"
+        }
+      ],
+      "priority": 0
+    },
+    {
+      "id": "location",
+      "label": "Location",
+      "hint": "Near / on route first \u00b7 far only for special or deep deal",
+      "options": [
+        {
+          "id": "loc:ca_only",
+          "label": "CA Only (SJ + California)"
+        },
+        {
+          "id": "loc:san_jose_near",
+          "label": "Near San Jose / South Bay"
+        },
+        {
+          "id": "loc:ca_co_corridor",
+          "label": "On Route CA \u2192 CO"
+        },
+        {
+          "id": "loc:california",
+          "label": "California Expand"
+        },
+        {
+          "id": "loc:near_home",
+          "label": "Near Gardner / Huerfano"
+        },
+        {
+          "id": "loc:front_range",
+          "label": "Front Range \u00b7 Pueblo \u00b7 COS"
+        },
+        {
+          "id": "loc:colorado",
+          "label": "Colorado"
+        },
+        {
+          "id": "loc:florida",
+          "label": "Florida"
+        },
+        {
+          "id": "loc:other",
+          "label": "Far / Off Route"
+        }
+      ],
+      "priority": 1
+    },
+    {
+      "id": "vehicle_specs",
+      "label": "Vehicle",
+      "options": [
+        {
+          "id": "spec:hd_tow",
+          "label": "3/4-Ton+ Tow Rated"
+        },
+        {
+          "id": "spec:commercial",
+          "label": "Box / Commercial / Reefer"
+        },
+        {
+          "id": "chevy_preferred",
+          "label": "Chevy / GMC \u00b7 HD tow \u00b7 cool vintage OK if 3/4-ton+"
+        },
+        {
+          "id": "spec:vintage_square",
+          "label": "Vintage / Square Body"
+        },
+        {
+          "id": "spec:vintage_quality",
+          "label": "Vintage + Quality"
+        },
+        {
+          "id": "spec:cool_special",
+          "label": "Cool / Special / Boxy Vintage"
+        },
+        {
+          "id": "spec:vintage_cool_gem",
+          "label": "High-Quality Vintage \u00b7 HD Tow"
+        },
+        {
+          "id": "spec:worth_extra_drive",
+          "label": "Worth Extra Drive"
+        },
+        {
+          "id": "spec:diesel",
+          "label": "Diesel"
+        },
+        {
+          "id": "spec:auction",
+          "label": "Auction / Surplus / Repo"
+        },
+        {
+          "id": "spec:grant_credit",
+          "label": "Grant / Tax-Credit Angle"
+        },
+        {
+          "id": "rebuilt",
+          "label": "Rebuilt / Reman"
+        },
+        {
+          "id": "fleet",
+          "label": "Fleet / Municipal"
+        },
+        {
+          "id": "fit:top",
+          "label": "Top Fit (75+)"
+        }
+      ],
+      "priority": 2
+    },
+    {
+      "id": "shortlist",
+      "label": "Shortlist",
+      "options": [
+        {
+          "id": "saved",
+          "label": "\ud83d\udccc Saved shortlist"
+        },
+        {
+          "id": "compare_pick",
+          "label": "\u2611 Compare export"
+        }
+      ],
+      "priority": 3
+    },
+    {
+      "id": "source",
+      "label": "Listing source",
+      "exclude": true,
+      "hint": "Uncheck a source to hide it",
+      "options": [
+        {
+          "id": "src:craigslist",
+          "label": "Craigslist"
+        },
+        {
+          "id": "src:facebook",
+          "label": "Facebook"
+        },
+        {
+          "id": "src:offerup",
+          "label": "OfferUp"
+        },
+        {
+          "id": "src:web:cars_com",
+          "label": "Cars.com"
+        },
+        {
+          "id": "src:web:truecar",
+          "label": "TrueCar"
+        },
+        {
+          "id": "src:web:ebay_motors",
+          "label": "eBay Motors"
+        },
+        {
+          "id": "src:web:autotrader",
+          "label": "Autotrader"
+        },
+        {
+          "id": "src:web:cargurus",
+          "label": "CarGurus"
+        },
+        {
+          "id": "src:auction:govdeals",
+          "label": "GovDeals"
+        },
+        {
+          "id": "src:auction:publicsurplus",
+          "label": "Public Surplus"
+        },
+        {
+          "id": "src:auction:propertyroom",
+          "label": "PropertyRoom"
+        }
+      ],
+      "priority": 4
+    }
+  ],
+  "routes": {
+    "gardner_to_pueblo": {
+      "name": "Gardner \u2192 Pueblo (I-25)",
+      "description": "Southern CO drive",
+      "tags": [
+        "on_route",
+        "pueblo_trip"
+      ],
+      "cities": [
+        "Gardner",
+        "Walsenburg",
+        "La Veta",
+        "Cuchara",
+        "Trinidad",
+        "Aguilar",
+        "Pueblo",
+        "Pueblo West",
+        "Colorado City",
+        "Rye",
+        "Canon City",
+        "Florence",
+        "Penrose",
+        "Fountain"
+      ]
+    },
+    "gardner_to_cos": {
+      "name": "Gardner \u2192 Colorado Springs (I-25)",
+      "description": "",
+      "tags": [
+        "on_route",
+        "cos_trip"
+      ],
+      "cities": [
+        "Gardner",
+        "Walsenburg",
+        "Pueblo",
+        "Colorado Springs",
+        "Monument",
+        "Fountain",
+        "Manitou Springs"
+      ]
+    },
+    "gardner_to_denver": {
+      "name": "Gardner \u2192 Denver (I-25)",
+      "description": "",
+      "tags": [
+        "on_route"
+      ],
+      "cities": [
+        "Gardner",
+        "Walsenburg",
+        "Pueblo",
+        "Colorado Springs",
+        "Castle Rock",
+        "Denver",
+        "Aurora",
+        "Lakewood",
+        "Arvada",
+        "Centennial",
+        "Littleton",
+        "Longmont",
+        "Boulder",
+        "Westminster",
+        "Thornton",
+        "Broomfield"
+      ]
+    },
+    "gardner_local": {
+      "name": "Near Gardner (60 mi)",
+      "description": "",
+      "tags": [
+        "near_home"
+      ],
+      "cities": [
+        "Gardner",
+        "Walsenburg",
+        "La Veta",
+        "Cuchara",
+        "Colorado City",
+        "Rye",
+        "Trinidad",
+        "Westcliffe"
+      ]
+    },
+    "denver_metro": {
+      "name": "Denver metro + Longmont",
+      "description": "",
+      "tags": [
+        "trip_destination",
+        "denver_metro"
+      ],
+      "cities": [
+        "Denver",
+        "Aurora",
+        "Lakewood",
+        "Arvada",
+        "Longmont",
+        "Boulder",
+        "Westminster",
+        "Thornton",
+        "Broomfield",
+        "Centennial",
+        "Littleton"
+      ]
+    },
+    "san_jose_expand": {
+      "name": "San Jose start \u2192 expand for deals",
+      "description": "South Bay first, then East Bay / Peninsula / Valley cheaper than CO",
+      "tags": [
+        "trip_destination",
+        "california",
+        "san_jose"
+      ],
+      "cities": [
+        "San Jose",
+        "Santa Clara",
+        "Sunnyvale",
+        "Mountain View",
+        "Palo Alto",
+        "Cupertino",
+        "Campbell",
+        "Milpitas",
+        "Fremont",
+        "Hayward",
+        "Oakland",
+        "San Francisco",
+        "San Mateo",
+        "Redwood City",
+        "Santa Cruz",
+        "Monterey",
+        "Salinas",
+        "Stockton",
+        "Modesto",
+        "Tracy",
+        "Livermore",
+        "Sacramento",
+        "Elk Grove",
+        "Fresno",
+        "Merced",
+        "Clovis",
+        "Hanford",
+        "Bakersfield"
+      ]
+    },
+    "california_nov": {
+      "name": "California \u00b7 Nov expand (Valley + inland)",
+      "description": "Cheaper inland ring beyond Bay",
+      "tags": [
+        "trip_destination",
+        "california"
+      ],
+      "cities": [
+        "Fresno",
+        "Clovis",
+        "Visalia",
+        "Hanford",
+        "Tulare",
+        "Bakersfield",
+        "Merced",
+        "Modesto",
+        "Stockton",
+        "Sacramento",
+        "Elk Grove",
+        "Roseville",
+        "Redding",
+        "Chico",
+        "Riverside",
+        "San Bernardino",
+        "Ontario",
+        "Fontana"
+      ]
+    },
+    "ca_to_co_i80_i70": {
+      "name": "San Jose \u2192 Gardner (I-80 / I-70)",
+      "description": "Drive home corridor. Stop for Chevy/GMC HD that beat Glenwood CO ~$9.5k bar. Primary: I-80 east through Reno / Salt Lake, then I-70 into Grand Junction \u2192 Glenwood \u2192 Denver, I-25 south to Pueblo / Gardner.\n",
+      "tags": [
+        "on_route",
+        "ca_to_co",
+        "buy_now"
+      ],
+      "cities": [
+        "San Jose",
+        "Tracy",
+        "Stockton",
+        "Sacramento",
+        "Roseville",
+        "Auburn",
+        "Reno",
+        "Sparks",
+        "Fernley",
+        "Winnemucca",
+        "Elko",
+        "West Wendover",
+        "Salt Lake City",
+        "West Valley City",
+        "Ogden",
+        "Provo",
+        "Orem",
+        "Spanish Fork",
+        "Price",
+        "Green River",
+        "Grand Junction",
+        "Fruita",
+        "Rifle",
+        "Glenwood Springs",
+        "Eagle",
+        "Vail",
+        "Silverthorne",
+        "Denver",
+        "Castle Rock",
+        "Colorado Springs",
+        "Pueblo",
+        "Walsenburg",
+        "Gardner"
+      ]
+    },
+    "ca_to_co_i40_alt": {
+      "name": "CA \u2192 CO southern alt (I-40 / I-25)",
+      "description": "Optional southern path if timing fits \u2014 Flagstaff / Albuquerque then I-25 north",
+      "tags": [
+        "on_route",
+        "ca_to_co_alt"
+      ],
+      "cities": [
+        "Bakersfield",
+        "Barstow",
+        "Needles",
+        "Kingman",
+        "Flagstaff",
+        "Gallup",
+        "Albuquerque",
+        "Santa Fe",
+        "Raton",
+        "Trinidad",
+        "Walsenburg",
+        "Gardner"
+      ]
+    }
+  },
+  "listings": [
+    {
+      "id": "https://offerup.com/item/detail/7cb902f3-a006-3457-a243-4084044e0524",
+      "posting_id": "kate-vehicles:offerup:https://offerup.com/item/detail/7cb902f3-a006-3457-a243-4084044e0524",
+      "title": "2004 GMC Sierra 3500",
+      "url": "https://offerup.com/item/detail/7cb902f3-a006-3457-a243-4084044e0524",
+      "price": "$12000",
+      "location": "OfferUp \u00b7 San Jose start \u00b7 Pine Bluffs, WY",
+      "score": 130,
+      "tier": "worth_the_drive",
+      "source": "offerup",
+      "platform": "OfferUp",
+      "platform_icon": "\ud83d\udcf1",
+      "category_id": "trucks",
+      "category_label": "Trucks",
+      "category_icon": "\ud83d\udefb",
+      "route_tags": {
+        "trip_destination": "San Jose expand",
+        "california": "San Jose expand",
+        "san_jose": "San Jose expand",
+        "on_route": "On route CA \u2192 CO",
+        "ca_to_co": "On route CA \u2192 CO",
+        "buy_now": "On route CA \u2192 CO"
+      },
+      "route_ids": [
+        "san_jose_expand",
+        "ca_to_co_i80_i70"
+      ],
+      "template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "pickup_message": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "image_url": "assets/listing-photos/3bedd0e2be3f90.jpg",
+      "image_urls": [
+        "assets/listing-photos/3bedd0e2be3f90.jpg"
+      ],
+      "description": "",
+      "reply_email": "",
+      "reply_url": "https://offerup.com/item/detail/7cb902f3-a006-3457-a243-4084044e0524",
+      "contact_method": "site",
+      "contact_label": "Message on OfferUp",
+      "contact_url": "https://offerup.com/item/detail/7cb902f3-a006-3457-a243-4084044e0524",
+      "is_priority": true,
+      "is_free": false,
+      "is_free_price": false,
+      "is_new": true,
+      "is_estate_sale": false,
+      "sale_dates": "",
+      "also_on": [],
+      "year": "2004",
+      "make": "GMC",
+      "model": "Sierra 3500",
+      "miles": "",
+      "make_preferred": true,
+      "preferred_match": "gmc",
+      "is_rebuilt": false,
+      "is_fleet": false,
+      "price_usd": 12000,
+      "location_band": "san_jose_near",
+      "is_california": true,
+      "fit_score": 92,
+      "fit_label": "Top fit",
+      "fit_tow_class": "A",
+      "is_diesel": false,
+      "is_hd_tow": true,
+      "is_commercial": false,
+      "is_auction": false,
+      "grant_credit_angle": false,
+      "avoid_ram": false,
+      "avoid_ford_60": false,
+      "is_vintage_square": false,
+      "is_vintage_quality": false,
+      "is_cool_special": false,
+      "vintage_cool_gem": false,
+      "is_older_vintage": false,
+      "worth_extra_drive": true,
+      "deep_deal_vs_co": false,
+      "save_vs_co_usd": -2500,
+      "miles_int": null,
+      "open_url": "https://offerup.com/item/detail/7cb902f3-a006-3457-a243-4084044e0524",
+      "open_source": "offerup",
+      "open_platform": "OfferUp",
+      "open_platform_icon": "\ud83d\udcf1"
+    },
+    {
+      "id": "https://offerup.com/item/detail/72b81404-6e57-3a4f-a295-3197d759244b",
+      "posting_id": "kate-vehicles:offerup:https://offerup.com/item/detail/72b81404-6e57-3a4f-a295-3197d759244b",
+      "title": "2007 Chevrolet Silverado 3500",
+      "url": "https://offerup.com/item/detail/72b81404-6e57-3a4f-a295-3197d759244b",
+      "price": "$17599",
+      "location": "OfferUp \u00b7 San Jose start \u00b7 Colorado Springs, CO",
+      "score": 130,
+      "tier": "worth_the_drive",
+      "source": "offerup",
+      "platform": "OfferUp",
+      "platform_icon": "\ud83d\udcf1",
+      "category_id": "trucks",
+      "category_label": "Trucks",
+      "category_icon": "\ud83d\udefb",
+      "route_tags": {
+        "on_route": "On route CA \u2192 CO",
+        "cos_trip": "Route to COS",
+        "trip_destination": "San Jose expand",
+        "california": "San Jose expand",
+        "san_jose": "San Jose expand",
+        "ca_to_co": "On route CA \u2192 CO",
+        "buy_now": "On route CA \u2192 CO"
+      },
+      "route_ids": [
+        "gardner_to_cos",
+        "gardner_to_denver",
+        "san_jose_expand",
+        "ca_to_co_i80_i70"
+      ],
+      "template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "pickup_message": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "image_url": "assets/listing-photos/076ba0dee2420f.jpg",
+      "image_urls": [
+        "assets/listing-photos/076ba0dee2420f.jpg"
+      ],
+      "description": "",
+      "reply_email": "",
+      "reply_url": "https://offerup.com/item/detail/72b81404-6e57-3a4f-a295-3197d759244b",
+      "contact_method": "site",
+      "contact_label": "Message on OfferUp",
+      "contact_url": "https://offerup.com/item/detail/72b81404-6e57-3a4f-a295-3197d759244b",
+      "is_priority": true,
+      "is_free": false,
+      "is_free_price": false,
+      "is_new": true,
+      "is_estate_sale": false,
+      "sale_dates": "",
+      "also_on": [],
+      "year": "2007",
+      "make": "Chevrolet",
+      "model": "Silverado 3500",
+      "miles": "",
+      "make_preferred": true,
+      "preferred_match": "chevrolet",
+      "is_rebuilt": false,
+      "is_fleet": false,
+      "price_usd": 17599,
+      "location_band": "san_jose_near",
+      "is_california": true,
+      "fit_score": 91,
+      "fit_label": "Top fit",
+      "fit_tow_class": "A",
+      "is_diesel": false,
+      "is_hd_tow": true,
+      "is_commercial": false,
+      "is_auction": false,
+      "grant_credit_angle": false,
+      "avoid_ram": false,
+      "avoid_ford_60": false,
+      "is_vintage_square": false,
+      "is_vintage_quality": false,
+      "is_cool_special": false,
+      "vintage_cool_gem": false,
+      "is_older_vintage": false,
+      "worth_extra_drive": true,
+      "deep_deal_vs_co": false,
+      "save_vs_co_usd": -8099,
+      "miles_int": null,
+      "open_url": "https://offerup.com/item/detail/72b81404-6e57-3a4f-a295-3197d759244b",
+      "open_source": "offerup",
+      "open_platform": "OfferUp",
+      "open_platform_icon": "\ud83d\udcf1"
+    },
+    {
+      "id": "https://offerup.com/item/detail/43a63be1-571e-3bd2-ba63-97226db08515",
+      "posting_id": "kate-vehicles:offerup:https://offerup.com/item/detail/43a63be1-571e-3bd2-ba63-97226db08515",
+      "title": "2011 Chevrolet Silverado 2500",
+      "url": "https://offerup.com/item/detail/43a63be1-571e-3bd2-ba63-97226db08515",
+      "price": "$11000",
+      "location": "OfferUp \u00b7 San Jose start \u00b7 Wattenburg, CO",
+      "score": 170,
+      "tier": "worth_the_drive",
+      "source": "offerup",
+      "platform": "OfferUp",
+      "platform_icon": "\ud83d\udcf1",
+      "category_id": "trucks",
+      "category_label": "Trucks",
+      "category_icon": "\ud83d\udefb",
+      "route_tags": {
+        "trip_destination": "San Jose expand",
+        "california": "San Jose expand",
+        "san_jose": "San Jose expand",
+        "on_route": "On route CA \u2192 CO",
+        "ca_to_co": "On route CA \u2192 CO",
+        "buy_now": "On route CA \u2192 CO"
+      },
+      "route_ids": [
+        "san_jose_expand",
+        "ca_to_co_i80_i70"
+      ],
+      "template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "pickup_message": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "image_url": "assets/listing-photos/d8e06e02b0b649.jpg",
+      "image_urls": [
+        "assets/listing-photos/d8e06e02b0b649.jpg"
+      ],
+      "description": "",
+      "reply_email": "",
+      "reply_url": "https://offerup.com/item/detail/43a63be1-571e-3bd2-ba63-97226db08515",
+      "contact_method": "site",
+      "contact_label": "Message on OfferUp",
+      "contact_url": "https://offerup.com/item/detail/43a63be1-571e-3bd2-ba63-97226db08515",
+      "is_priority": true,
+      "is_free": false,
+      "is_free_price": false,
+      "is_new": true,
+      "is_estate_sale": false,
+      "sale_dates": "",
+      "also_on": [],
+      "year": "2011",
+      "make": "Chevrolet",
+      "model": "Silverado 2500",
+      "miles": "",
+      "make_preferred": true,
+      "preferred_match": "chevrolet",
+      "is_rebuilt": false,
+      "is_fleet": false,
+      "price_usd": 11000,
+      "location_band": "san_jose_near",
+      "is_california": true,
+      "fit_score": 85,
+      "fit_label": "Top fit",
+      "fit_tow_class": "B",
+      "is_diesel": false,
+      "is_hd_tow": true,
+      "is_commercial": false,
+      "is_auction": false,
+      "grant_credit_angle": false,
+      "avoid_ram": false,
+      "avoid_ford_60": false,
+      "is_vintage_square": false,
+      "is_vintage_quality": false,
+      "is_cool_special": false,
+      "vintage_cool_gem": false,
+      "is_older_vintage": false,
+      "worth_extra_drive": true,
+      "deep_deal_vs_co": false,
+      "save_vs_co_usd": -1500,
+      "miles_int": null,
+      "open_url": "https://offerup.com/item/detail/43a63be1-571e-3bd2-ba63-97226db08515",
+      "open_source": "offerup",
+      "open_platform": "OfferUp",
+      "open_platform_icon": "\ud83d\udcf1"
+    },
+    {
+      "id": "https://offerup.com/item/detail/f8d8f350-b22a-3b28-b6e3-fabc1d46dd95",
+      "posting_id": "kate-vehicles:offerup:https://offerup.com/item/detail/f8d8f350-b22a-3b28-b6e3-fabc1d46dd95",
+      "title": "2005 GMC Sierra 2500",
+      "url": "https://offerup.com/item/detail/f8d8f350-b22a-3b28-b6e3-fabc1d46dd95",
+      "price": "$9000",
+      "location": "OfferUp \u00b7 San Jose start \u00b7 Colorado Springs, CO",
+      "score": 130,
+      "tier": "worth_the_drive",
+      "source": "offerup",
+      "platform": "OfferUp",
+      "platform_icon": "\ud83d\udcf1",
+      "category_id": "trucks",
+      "category_label": "Trucks",
+      "category_icon": "\ud83d\udefb",
+      "route_tags": {
+        "on_route": "On route CA \u2192 CO",
+        "cos_trip": "Route to COS",
+        "trip_destination": "San Jose expand",
+        "california": "San Jose expand",
+        "san_jose": "San Jose expand",
+        "ca_to_co": "On route CA \u2192 CO",
+        "buy_now": "On route CA \u2192 CO"
+      },
+      "route_ids": [
+        "gardner_to_cos",
+        "gardner_to_denver",
+        "san_jose_expand",
+        "ca_to_co_i80_i70"
+      ],
+      "template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "pickup_message": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "image_url": "assets/listing-photos/38938411ff71c9.jpg",
+      "image_urls": [
+        "assets/listing-photos/38938411ff71c9.jpg"
+      ],
+      "description": "",
+      "reply_email": "",
+      "reply_url": "https://offerup.com/item/detail/f8d8f350-b22a-3b28-b6e3-fabc1d46dd95",
+      "contact_method": "site",
+      "contact_label": "Message on OfferUp",
+      "contact_url": "https://offerup.com/item/detail/f8d8f350-b22a-3b28-b6e3-fabc1d46dd95",
+      "is_priority": true,
+      "is_free": false,
+      "is_free_price": false,
+      "is_new": true,
+      "is_estate_sale": false,
+      "sale_dates": "",
+      "also_on": [],
+      "year": "2005",
+      "make": "GMC",
+      "model": "Sierra 2500",
+      "miles": "",
+      "make_preferred": true,
+      "preferred_match": "gmc",
+      "is_rebuilt": false,
+      "is_fleet": false,
+      "price_usd": 9000,
+      "location_band": "san_jose_near",
+      "is_california": true,
+      "fit_score": 85,
+      "fit_label": "Top fit",
+      "fit_tow_class": "B",
+      "is_diesel": false,
+      "is_hd_tow": true,
+      "is_commercial": false,
+      "is_auction": false,
+      "grant_credit_angle": false,
+      "avoid_ram": false,
+      "avoid_ford_60": false,
+      "is_vintage_square": false,
+      "is_vintage_quality": false,
+      "is_cool_special": false,
+      "vintage_cool_gem": false,
+      "is_older_vintage": false,
+      "worth_extra_drive": true,
+      "deep_deal_vs_co": false,
+      "save_vs_co_usd": 500,
+      "miles_int": null,
+      "open_url": "https://offerup.com/item/detail/f8d8f350-b22a-3b28-b6e3-fabc1d46dd95",
+      "open_source": "offerup",
+      "open_platform": "OfferUp",
+      "open_platform_icon": "\ud83d\udcf1"
+    },
+    {
+      "id": "https://offerup.com/item/detail/526544fc-160b-3b25-b0bc-6d6e4b771050",
+      "posting_id": "kate-vehicles:offerup:https://offerup.com/item/detail/526544fc-160b-3b25-b0bc-6d6e4b771050",
+      "title": "2011 Chevrolet Silverado 2500 HD Extended Cab",
+      "url": "https://offerup.com/item/detail/526544fc-160b-3b25-b0bc-6d6e4b771050",
+      "price": "$11900.00",
+      "location": "OfferUp \u00b7 San Jose start \u00b7 Denver, CO",
+      "score": 170,
+      "tier": "worth_the_drive",
+      "source": "offerup",
+      "platform": "OfferUp",
+      "platform_icon": "\ud83d\udcf1",
+      "category_id": "trucks",
+      "category_label": "Trucks",
+      "category_icon": "\ud83d\udefb",
+      "route_tags": {
+        "on_route": "On route CA \u2192 CO",
+        "trip_destination": "San Jose expand",
+        "denver_metro": "Trip destination",
+        "california": "San Jose expand",
+        "san_jose": "San Jose expand",
+        "ca_to_co": "On route CA \u2192 CO",
+        "buy_now": "On route CA \u2192 CO"
+      },
+      "route_ids": [
+        "gardner_to_denver",
+        "denver_metro",
+        "san_jose_expand",
+        "ca_to_co_i80_i70"
+      ],
+      "template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "pickup_message": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "image_url": "assets/listing-photos/9b3c7be53d0f56.jpg",
+      "image_urls": [
+        "assets/listing-photos/9b3c7be53d0f56.jpg"
+      ],
+      "description": "",
+      "reply_email": "",
+      "reply_url": "https://offerup.com/item/detail/526544fc-160b-3b25-b0bc-6d6e4b771050",
+      "contact_method": "site",
+      "contact_label": "Message on OfferUp",
+      "contact_url": "https://offerup.com/item/detail/526544fc-160b-3b25-b0bc-6d6e4b771050",
+      "is_priority": true,
+      "is_free": false,
+      "is_free_price": false,
+      "is_new": true,
+      "is_estate_sale": false,
+      "sale_dates": "",
+      "also_on": [],
+      "year": "2011",
+      "make": "Chevrolet",
+      "model": "Silverado 2500",
+      "miles": "",
+      "make_preferred": true,
+      "preferred_match": "chevrolet",
+      "is_rebuilt": false,
+      "is_fleet": false,
+      "price_usd": 11900,
+      "location_band": "san_jose_near",
+      "is_california": true,
+      "fit_score": 84,
+      "fit_label": "Top fit",
+      "fit_tow_class": "B",
+      "is_diesel": false,
+      "is_hd_tow": true,
+      "is_commercial": false,
+      "is_auction": false,
+      "grant_credit_angle": false,
+      "avoid_ram": false,
+      "avoid_ford_60": false,
+      "is_vintage_square": false,
+      "is_vintage_quality": false,
+      "is_cool_special": false,
+      "vintage_cool_gem": false,
+      "is_older_vintage": false,
+      "worth_extra_drive": true,
+      "deep_deal_vs_co": false,
+      "save_vs_co_usd": -2400,
+      "miles_int": null,
+      "open_url": "https://offerup.com/item/detail/526544fc-160b-3b25-b0bc-6d6e4b771050",
+      "open_source": "offerup",
+      "open_platform": "OfferUp",
+      "open_platform_icon": "\ud83d\udcf1"
+    },
+    {
+      "id": "https://offerup.com/item/detail/0499667d-04a7-3f24-81ee-ae5a551263cc",
+      "posting_id": "kate-vehicles:offerup:https://offerup.com/item/detail/0499667d-04a7-3f24-81ee-ae5a551263cc",
+      "title": "2018 GMC Sierra 2500 HD",
+      "url": "https://offerup.com/item/detail/0499667d-04a7-3f24-81ee-ae5a551263cc",
+      "price": "$13000",
+      "location": "OfferUp \u00b7 San Jose start \u00b7 Denver, CO",
+      "score": 130,
+      "tier": "worth_the_drive",
+      "source": "offerup",
+      "platform": "OfferUp",
+      "platform_icon": "\ud83d\udcf1",
+      "category_id": "trucks",
+      "category_label": "Trucks",
+      "category_icon": "\ud83d\udefb",
+      "route_tags": {
+        "on_route": "On route CA \u2192 CO",
+        "trip_destination": "San Jose expand",
+        "denver_metro": "Trip destination",
+        "california": "San Jose expand",
+        "san_jose": "San Jose expand",
+        "ca_to_co": "On route CA \u2192 CO",
+        "buy_now": "On route CA \u2192 CO"
+      },
+      "route_ids": [
+        "gardner_to_denver",
+        "denver_metro",
+        "san_jose_expand",
+        "ca_to_co_i80_i70"
+      ],
+      "template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "pickup_message": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "image_url": "assets/listing-photos/f3cdb3d6c104b1.jpg",
+      "image_urls": [
+        "assets/listing-photos/f3cdb3d6c104b1.jpg"
+      ],
+      "description": "",
+      "reply_email": "",
+      "reply_url": "https://offerup.com/item/detail/0499667d-04a7-3f24-81ee-ae5a551263cc",
+      "contact_method": "site",
+      "contact_label": "Message on OfferUp",
+      "contact_url": "https://offerup.com/item/detail/0499667d-04a7-3f24-81ee-ae5a551263cc",
+      "is_priority": true,
+      "is_free": false,
+      "is_free_price": false,
+      "is_new": true,
+      "is_estate_sale": false,
+      "sale_dates": "",
+      "also_on": [],
+      "year": "2018",
+      "make": "GMC",
+      "model": "Sierra 2500",
+      "miles": "",
+      "make_preferred": true,
+      "preferred_match": "gmc",
+      "is_rebuilt": false,
+      "is_fleet": false,
+      "price_usd": 13000,
+      "location_band": "san_jose_near",
+      "is_california": true,
+      "fit_score": 84,
+      "fit_label": "Top fit",
+      "fit_tow_class": "B",
+      "is_diesel": false,
+      "is_hd_tow": true,
+      "is_commercial": false,
+      "is_auction": false,
+      "grant_credit_angle": false,
+      "avoid_ram": false,
+      "avoid_ford_60": false,
+      "is_vintage_square": false,
+      "is_vintage_quality": false,
+      "is_cool_special": false,
+      "vintage_cool_gem": false,
+      "is_older_vintage": false,
+      "worth_extra_drive": true,
+      "deep_deal_vs_co": false,
+      "save_vs_co_usd": -3500,
+      "miles_int": null,
+      "open_url": "https://offerup.com/item/detail/0499667d-04a7-3f24-81ee-ae5a551263cc",
+      "open_source": "offerup",
+      "open_platform": "OfferUp",
+      "open_platform_icon": "\ud83d\udcf1"
+    },
+    {
+      "id": "https://offerup.com/item/detail/32adf794-c2e5-3579-8f04-379afe2fef17",
+      "posting_id": "kate-vehicles:offerup:https://offerup.com/item/detail/32adf794-c2e5-3579-8f04-379afe2fef17",
+      "title": "2012 GMC Sierra 2500",
+      "url": "https://offerup.com/item/detail/32adf794-c2e5-3579-8f04-379afe2fef17",
+      "price": "$18000",
+      "location": "OfferUp \u00b7 San Jose start \u00b7 Denver, CO",
+      "score": 130,
+      "tier": "worth_the_drive",
+      "source": "offerup",
+      "platform": "OfferUp",
+      "platform_icon": "\ud83d\udcf1",
+      "category_id": "trucks",
+      "category_label": "Trucks",
+      "category_icon": "\ud83d\udefb",
+      "route_tags": {
+        "on_route": "On route CA \u2192 CO",
+        "trip_destination": "San Jose expand",
+        "denver_metro": "Trip destination",
+        "california": "San Jose expand",
+        "san_jose": "San Jose expand",
+        "ca_to_co": "On route CA \u2192 CO",
+        "buy_now": "On route CA \u2192 CO"
+      },
+      "route_ids": [
+        "gardner_to_denver",
+        "denver_metro",
+        "san_jose_expand",
+        "ca_to_co_i80_i70"
+      ],
+      "template": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "pickup_message": "Hi \u2014 is this still available? Looking for a Chevy/GMC 2500/3500 (Duramax preferred) for daily + farm use, and can come look this week if title and condition match the ad.\n\nText/call: 720-701-2646\nEmail works too.\n\nThanks,\nKate",
+      "image_url": "assets/listing-photos/bbe7e4d15d98e5.jpg",
+      "image_urls": [
+        "assets/listing-photos/bbe7e4d15d98e5.jpg"
+      ],
+      "description": "",
+      "reply_email": "",
+      "reply_url": "https://offerup.com/item/detail/32adf794-c2e5-3579-8f04-379afe2fef17",
+      "contact_method": "site",
+      "contact_label": "Message on OfferUp",
+      "contact_url": "https://offerup.com/item/detail/32adf794-c2e5-3579-8f04-379afe2fef17",
+      "is_priority": true,
+      "is_free": false,
+      "is_free_price": false,
+      "is_new": true,
+      "is_estate_sale": false,
+      "sale_dates": "",
+      "also_on": [],
+      "year": "2012",
+      "make": "GMC",
+      "model": "Sierra 2500",
+      "miles": "",
+      "make_preferred": true,
+      "preferred_match": "gmc",
+      "is_rebuilt": false,
+      "is_fleet": false,
+      "price_usd": 18000,
+      "location_band": "san_jose_near",
+      "is_california": true,
+      "fit_score": 83,
+      "fit_label": "Top fit",
+      "fit_tow_class": "B",
+      "is_diesel": false,
+      "is_hd_tow": true,
+      "is_commercial": false,
+      "is_auction": false,
+      "grant_credit_angle": false,
+      "avoid_ram": false,
+      "avoid_ford_60": false,
+      "is_vintage_square": false,
+      "is_vintage_quality": false,
+      "is_cool_special": false,
+      "vintage_cool_gem": false,
+      "is_older_vintage": false,
+      "worth_extra_drive": true,
+      "deep_deal_vs_co": false,
+      "save_vs_co_usd": -8500,
+      "miles_int": null,
+      "open_url": "https://offerup.com/item/detail/32adf794-c2e5-3579-8f04-379afe2fef17",
+      "open_source": "offerup",
+      "open_platform": "OfferUp",
+      "open_platform_icon": "\ud83d\udcf1"
+    }
+  ],
+  "sell_listings": [],
+  "sale_targets": {
+    "avion": {
+      "year": 1969,
+      "make": "Avion",
+      "length_ft": 36,
+      "min_ask_usd": 26000,
+      "target_window": "2027-summer",
+      "markets": [
+        "CO",
+        "CA",
+        "FL"
+      ]
+    }
+  },
+  "comp_stats": {
+    "count": 0,
+    "priced_count": 0,
+    "median_usd": null,
+    "min_usd": null,
+    "max_usd": null,
+    "floor_usd": 26000,
+    "above_floor_count": 0,
+    "target_window": "2027-summer",
+    "timing_note": "Strongest buyer pools: NorCal + Pacific NW \u00b7 snowbird season Nov\u2013Mar (AZ/FL). Plan to list toward Summer 2027 \u2014 watch comps through winter 2026\u201327."
+  },
+  "market_tabs_enabled": true,
+  "buy_hold_until": "",
+  "public_url": "https://gildedgooseltd.github.io/Auto-Skout/auto-skout/",
+  "exclude_categories": [],
+  "exclude_title_keywords": [
+    "salvage title",
+    "flood",
+    "lemon",
+    "parts only",
+    "parts truck",
+    "parting out",
+    "for parts",
+    "part out",
+    "transmission only",
+    "engine only",
+    "toy",
+    "toys",
+    "hot wheels",
+    "matchbox",
+    "tonka",
+    "diecast",
+    "die cast",
+    "power wheels",
+    "remote control",
+    "lego",
+    "roller",
+    "no title",
+    "bill of sale only",
+    "dually",
+    "dualie",
+    "dully",
+    "dual rear",
+    "dual rear wheel",
+    "drw",
+    "movie trailer",
+    "film trailer",
+    "trailer park",
+    "utility trailer",
+    "flatbed trailer",
+    "livestock trailer",
+    "horse trailer",
+    "travel trailer",
+    "camper trailer",
+    "enclosed trailer",
+    "gooseneck trailer",
+    "bumper pull",
+    "fifth wheel",
+    "5th wheel",
+    "argosy",
+    "airstream",
+    "brake controller",
+    "trailer jack",
+    "tongue jack",
+    "stabilizer jack",
+    "brand new",
+    "still on lot",
+    "cpo",
+    "certified pre-owned",
+    "dealer demo",
+    "0 miles",
+    "0 mi",
+    "6.0 powerstroke",
+    "6.0 power stroke",
+    "powerstroke 6.0",
+    "6.0l powerstroke",
+    "6.0 diesel powerstroke",
+    "corvette",
+    "firewood",
+    "fire wood",
+    "seasoned wood",
+    "cord of wood",
+    "lumber",
+    "dodge ram",
+    "ram 1500",
+    "ram 2500",
+    "ram 3500"
+  ],
+  "route_city_hints": [
+    "Aguilar",
+    "Albuquerque",
+    "Arvada",
+    "Auburn",
+    "Aurora",
+    "Bakersfield",
+    "Barstow",
+    "Boulder",
+    "Broomfield",
+    "Campbell",
+    "Canon City",
+    "Castle Rock",
+    "Centennial",
+    "Chico",
+    "Clovis",
+    "Colorado City",
+    "Colorado Springs",
+    "Cuchara",
+    "Cupertino",
+    "Denver",
+    "Eagle",
+    "Elk Grove",
+    "Elko",
+    "Fernley",
+    "Flagstaff",
+    "Florence",
+    "Fontana",
+    "Fountain",
+    "Fremont",
+    "Fresno",
+    "Fruita",
+    "Gallup",
+    "Gardner",
+    "Glenwood Springs",
+    "Grand Junction",
+    "Green River",
+    "Hanford",
+    "Hayward",
+    "Kingman",
+    "La Veta",
+    "Lakewood",
+    "Littleton",
+    "Livermore",
+    "Longmont",
+    "Manitou Springs",
+    "Merced",
+    "Milpitas",
+    "Modesto",
+    "Monterey",
+    "Monument",
+    "Mountain View",
+    "Needles",
+    "Oakland",
+    "Ogden",
+    "Ontario",
+    "Orem",
+    "Palo Alto",
+    "Penrose",
+    "Price",
+    "Provo",
+    "Pueblo",
+    "Pueblo West",
+    "Raton",
+    "Redding",
+    "Redwood City",
+    "Reno",
+    "Rifle",
+    "Riverside",
+    "Roseville",
+    "Rye",
+    "Sacramento",
+    "Salinas",
+    "Salt Lake City",
+    "San Bernardino",
+    "San Francisco",
+    "San Jose",
+    "San Mateo",
+    "Santa Clara",
+    "Santa Cruz",
+    "Santa Fe",
+    "Silverthorne",
+    "Spanish Fork",
+    "Sparks",
+    "Stockton",
+    "Sunnyvale",
+    "Thornton",
+    "Tracy",
+    "Trinidad",
+    "Tulare",
+    "Vail",
+    "Visalia",
+    "Walsenburg",
+    "West Valley City",
+    "West Wendover",
+    "Westcliffe",
+    "Westminster",
+    "Winnemucca"
+  ],
+  "default_route_dest": "Pueblo",
+  "quick_searches": {
+    "route_dest": "",
+    "route_label": "Nationwide",
+    "sort_default": "score",
+    "presets": []
+  },
+  "priority_keywords": [
+    "chevy",
+    "chevrolet",
+    "silverado",
+    "gmc",
+    "sierra",
+    "2500hd",
+    "3500hd",
+    "f-250",
+    "f-350",
+    "f250",
+    "f350",
+    "silverado 2500",
+    "silverado 3500",
+    "rebuilt engine",
+    "rebuilt transmission",
+    "reman engine",
+    "reman transmission",
+    "fleet maintained",
+    "service records",
+    "documented maintenance",
+    "tow package",
+    "max tow",
+    "camper package",
+    "brake controller",
+    "diesel",
+    "7.3",
+    "duramax",
+    "allison",
+    "cummins",
+    "crew cab",
+    "LT",
+    "LTZ",
+    "SLE",
+    "SLT",
+    "super duty",
+    "square body",
+    "squarebody",
+    "c20",
+    "c30",
+    "k20",
+    "k30",
+    "3/4 ton",
+    "one ton",
+    "vintage truck",
+    "classic truck",
+    "cheyenne",
+    "fleetside",
+    "bullnose",
+    "obs chevy",
+    "gmt400",
+    "gmt800",
+    "rust free",
+    "garaged",
+    "solid frame",
+    "resto mod",
+    "restored",
+    "show truck",
+    "box truck",
+    "commercial truck",
+    "work truck",
+    "reefer",
+    "refrigerated",
+    "fleet truck",
+    "municipal",
+    "surplus",
+    "auction",
+    "police auction",
+    "bank repo"
+  ],
+  "locations": [
+    {
+      "id": "front-range-denver-cos-longmont-1",
+      "name": "Front Range (Denver / COS / Longmont)",
+      "city": "Denver",
+      "route_dest": "Denver",
+      "notes": "Denver \u00b7 COS rocks \u00b7 Longmont haul \u2014 vehicle scout window",
+      "start": "2026-06-13",
+      "end": "2026-06-27",
+      "date_label": "June 13\u201327 \u2014 Sat\u2013Sat"
+    },
+    {
+      "id": "gardner-home-0",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "Home base",
+      "start": "2026-06-01",
+      "end": "2026-06-12",
+      "date_label": "June 1\u201312 \u2014 Mon\u2013Fri"
+    },
+    {
+      "id": "gardner-home-2",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "Wider CO radius \u2014 daily+farm HD Duramax scout; Avion \u22641x/month",
+      "start": "2026-06-28",
+      "end": "2026-10-31",
+      "date_label": "June 28 \u2014 Sun \u2192 October 31 \u2014 Sat"
+    },
+    {
+      "id": "gardner-home-4",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "date_label": "December 1\u201331 \u2014 Tue\u2013Thu"
+    },
+    {
+      "id": "san-jose-truck-scout-nov-3",
+      "name": "San Jose truck scout (Nov)",
+      "city": "San Jose",
+      "route_dest": "San Jose",
+      "notes": "Start San Jose / South Bay. Expand: Peninsula \u00b7 East Bay \u00b7 Monterey \u00b7 Stockton \u00b7 Modesto \u00b7 Sacramento \u00b7 Fresno / Central Valley for cheaper than CO inventory. Drive home: stop along I-80 / I-70 (Reno \u00b7 Salt Lake \u00b7 Wyoming \u00b7 Grand Junction \u00b7 Glenwood) or I-40 alt (Flagstaff \u00b7 Albuquerque) for deals that beat the CO ~$9.5k bar. Older / square-body / high-mile Duramax OK. Locked rules (\u2264$20k \u00b7 Chevy/GMC HD \u00b7 no Ram \u00b7 skip Ford 6.0). Buy now.\n",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "date_label": "November 1\u201330 \u2014 Sun\u2013Mon"
+    }
+  ],
+  "upcoming_trips": [
+    {
+      "id": "front-range-denver-cos-longmont-1",
+      "name": "Front Range (Denver / COS / Longmont)",
+      "city": "Denver",
+      "route_dest": "Denver",
+      "notes": "Denver \u00b7 COS rocks \u00b7 Longmont haul \u2014 vehicle scout window",
+      "start": "2026-06-13",
+      "end": "2026-06-27",
+      "date_label": "June 13\u201327 \u2014 Sat\u2013Sat"
+    },
+    {
+      "id": "gardner-home-0",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "Home base",
+      "start": "2026-06-01",
+      "end": "2026-06-12",
+      "date_label": "June 1\u201312 \u2014 Mon\u2013Fri"
+    },
+    {
+      "id": "gardner-home-2",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "Wider CO radius \u2014 daily+farm HD Duramax scout; Avion \u22641x/month",
+      "start": "2026-06-28",
+      "end": "2026-10-31",
+      "date_label": "June 28 \u2014 Sun \u2192 October 31 \u2014 Sat"
+    },
+    {
+      "id": "gardner-home-4",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "date_label": "December 1\u201331 \u2014 Tue\u2013Thu"
+    },
+    {
+      "id": "san-jose-truck-scout-nov-3",
+      "name": "San Jose truck scout (Nov)",
+      "city": "San Jose",
+      "route_dest": "San Jose",
+      "notes": "Start San Jose / South Bay. Expand: Peninsula \u00b7 East Bay \u00b7 Monterey \u00b7 Stockton \u00b7 Modesto \u00b7 Sacramento \u00b7 Fresno / Central Valley for cheaper than CO inventory. Drive home: stop along I-80 / I-70 (Reno \u00b7 Salt Lake \u00b7 Wyoming \u00b7 Grand Junction \u00b7 Glenwood) or I-40 alt (Flagstaff \u00b7 Albuquerque) for deals that beat the CO ~$9.5k bar. Older / square-body / high-mile Duramax OK. Locked rules (\u2264$20k \u00b7 Chevy/GMC HD \u00b7 no Ram \u00b7 skip Ford 6.0). Buy now.\n",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "date_label": "November 1\u201330 \u2014 Sun\u2013Mon"
+    }
+  ],
+  "trips": [
+    {
+      "id": "front-range-denver-cos-longmont-1",
+      "name": "Front Range (Denver / COS / Longmont)",
+      "city": "Denver",
+      "route_dest": "Denver",
+      "notes": "Denver \u00b7 COS rocks \u00b7 Longmont haul \u2014 vehicle scout window",
+      "start": "2026-06-13",
+      "end": "2026-06-27",
+      "date_label": "June 13\u201327 \u2014 Sat\u2013Sat"
+    },
+    {
+      "id": "gardner-home-0",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "Home base",
+      "start": "2026-06-01",
+      "end": "2026-06-12",
+      "date_label": "June 1\u201312 \u2014 Mon\u2013Fri"
+    },
+    {
+      "id": "gardner-home-2",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "Wider CO radius \u2014 daily+farm HD Duramax scout; Avion \u22641x/month",
+      "start": "2026-06-28",
+      "end": "2026-10-31",
+      "date_label": "June 28 \u2014 Sun \u2192 October 31 \u2014 Sat"
+    },
+    {
+      "id": "gardner-home-4",
+      "name": "Gardner home",
+      "city": "Gardner",
+      "route_dest": "Gardner",
+      "notes": "",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "date_label": "December 1\u201331 \u2014 Tue\u2013Thu"
+    },
+    {
+      "id": "san-jose-truck-scout-nov-3",
+      "name": "San Jose truck scout (Nov)",
+      "city": "San Jose",
+      "route_dest": "San Jose",
+      "notes": "Start San Jose / South Bay. Expand: Peninsula \u00b7 East Bay \u00b7 Monterey \u00b7 Stockton \u00b7 Modesto \u00b7 Sacramento \u00b7 Fresno / Central Valley for cheaper than CO inventory. Drive home: stop along I-80 / I-70 (Reno \u00b7 Salt Lake \u00b7 Wyoming \u00b7 Grand Junction \u00b7 Glenwood) or I-40 alt (Flagstaff \u00b7 Albuquerque) for deals that beat the CO ~$9.5k bar. Older / square-body / high-mile Duramax OK. Locked rules (\u2264$20k \u00b7 Chevy/GMC HD \u00b7 no Ram \u00b7 skip Ford 6.0). Buy now.\n",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "date_label": "November 1\u201330 \u2014 Sun\u2013Mon"
+    }
+  ],
+  "active_sources": [
+    "Craigslist",
+    "Facebook",
+    "OfferUp"
+  ],
+  "channel_stats": [
+    {
+      "id": "craigslist",
+      "label": "Craigslist",
+      "icon": "\ud83d\udfe0",
+      "fetched": 0,
+      "showing": 0,
+      "status": "setup",
+      "setup_hint": ""
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "icon": "\ud83d\udcd8",
+      "fetched": 50,
+      "showing": 0,
+      "status": "filtered",
+      "setup_hint": "Run: src/scrapers/facebook.py --login"
+    },
+    {
+      "id": "offerup",
+      "label": "OfferUp",
+      "icon": "\ud83d\udcf1",
+      "fetched": 7,
+      "showing": 7,
+      "status": "ok",
+      "setup_hint": ""
+    },
+    {
+      "id": "web:cars_com",
+      "label": "Cars.com",
+      "icon": "\ud83d\ude97",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "web:truecar",
+      "label": "TrueCar",
+      "icon": "\ud83d\udcb2",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "web:ebay_motors",
+      "label": "eBay Motors",
+      "icon": "\ud83d\uded2",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "web:autotrader",
+      "label": "Autotrader",
+      "icon": "\ud83d\ude99",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "web:cargurus",
+      "label": "CarGurus",
+      "icon": "\ud83d\udcca",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "web:privateauto",
+      "label": "PrivateAuto",
+      "icon": "\ud83e\udd1d",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "web:autolist",
+      "label": "Autolist",
+      "icon": "\ud83d\udccb",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "web:iseecars",
+      "label": "iSeeCars",
+      "icon": "\ud83d\udd0d",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No matches this scan (or site blocked)"
+    },
+    {
+      "id": "auction:govdeals",
+      "label": "Govdeals",
+      "icon": "\ud83d\udd28",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No auction hits this scan (or site blocked)"
+    },
+    {
+      "id": "auction:publicsurplus",
+      "label": "Publicsurplus",
+      "icon": "\ud83d\udd28",
+      "fetched": 0,
+      "showing": 0,
+      "status": "empty",
+      "setup_hint": "No auction hits this scan (or site blocked)"
+    }
+  ],
+  "source_counts": [
+    {
+      "id": "craigslist",
+      "label": "Craigslist",
+      "icon": "\ud83d\udfe0",
+      "count": 0
+    },
+    {
+      "id": "offerup",
+      "label": "OfferUp",
+      "icon": "\ud83d\udcf1",
+      "count": 7
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "icon": "\ud83d\udcd8",
+      "count": 0
+    },
+    {
+      "id": "web:cars_com",
+      "label": "Cars.com",
+      "icon": "\ud83d\ude97",
+      "count": 0
+    },
+    {
+      "id": "web:truecar",
+      "label": "TrueCar",
+      "icon": "\ud83d\udcb2",
+      "count": 0
+    },
+    {
+      "id": "web:ebay_motors",
+      "label": "eBay Motors",
+      "icon": "\ud83d\uded2",
+      "count": 0
+    },
+    {
+      "id": "web:hemmings",
+      "label": "Hemmings",
+      "icon": "\ud83c\udfc1",
+      "count": 0
+    },
+    {
+      "id": "web:autotrader",
+      "label": "Autotrader",
+      "icon": "\ud83d\ude99",
+      "count": 0
+    },
+    {
+      "id": "web:cargurus",
+      "label": "CarGurus",
+      "icon": "\ud83d\udcca",
+      "count": 0
+    },
+    {
+      "id": "web:privateauto",
+      "label": "PrivateAuto",
+      "icon": "\ud83e\udd1d",
+      "count": 0
+    },
+    {
+      "id": "web:autolist",
+      "label": "Autolist",
+      "icon": "\ud83d\udccb",
+      "count": 0
+    },
+    {
+      "id": "web:iseecars",
+      "label": "iSeeCars",
+      "icon": "\ud83d\udd0d",
+      "count": 0
+    },
+    {
+      "id": "auction:govdeals",
+      "label": "GovDeals",
+      "icon": "\ud83c\udfdb",
+      "count": 0
+    },
+    {
+      "id": "auction:publicsurplus",
+      "label": "Public Surplus",
+      "icon": "\ud83d\udccb",
+      "count": 0
+    },
+    {
+      "id": "auction:propertyroom",
+      "label": "PropertyRoom",
+      "icon": "\ud83d\udc6e",
+      "count": 0
+    }
+  ],
+  "focus_trip_id": "",
+  "app_tabs": [
+    {
+      "id": "gardner-farm",
+      "label": "Skout",
+      "href": "../skout/",
+      "active": false
+    },
+    {
+      "id": "kate-vehicles",
+      "label": "Auto Skout",
+      "href": "./",
+      "active": true
+    },
+    {
+      "id": "estate-skout",
+      "label": "Estate Skout",
+      "href": "../estate-skout/",
+      "active": false
+    }
+  ],
+  "ui_defaults": {
+    "ca_only": true
+  }
+}
